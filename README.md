@@ -17,11 +17,13 @@ Los repositorios del proyecto son el testigo: cada regla de las instrucciones ci
 
 | Versión | Fecha | En una línea |
 |---|---|---|
-| V4 | 2026-11-07 | Instrucciones de un solo proyecto: rol, núcleo, evidencia, autoridad, ramas y auditoría |
-| V4.1 | noviembre de 2026 | Entran la puerta de consenso y el CRO como alguien que aprende mientras se trabaja |
-| V4.2 | 2026-11-25 | Propuesta nunca ratificada: mandato delegado, presupuesto de miradas y artefactos del medio |
-| V5 | 2026-12-03, ratificada el 2026-12-04 | El sistema se vuelve genérico: gobierno, conversación y dominio, en piezas separadas |
+| V4 | 2026-11-07 | Instrucciones de un solo proyecto: rol, núcleo, evidencia, autoridad, ramas y auditoría. El texto no se publica: vive en otro proyecto |
+| [V4.1](versiones/V4.1.md) | noviembre de 2026 | Entran la puerta de consenso y el CRO como alguien que aprende mientras se trabaja |
+| [V4.2](versiones/V4.2_propuesta_2026-11-25.md) | 2026-11-25 | Propuesta nunca ratificada: mandato delegado, presupuesto de miradas y artefactos del medio |
+| [V5](versiones/V5_2026-12-04.md) y su [Ficha](versiones/Ficha_NEXUS_publica.md) | 2026-12-03, ratificada el 2026-12-04 | El sistema se vuelve genérico: gobierno, conversación y dominio, en piezas separadas. **Versión vigente** |
 | V5 en uso | 2026-12-04 | Primer mandato delegado real, y el límite que apareció |
+
+**Fuente única de verdad:** la versión vigente de las instrucciones es la de este repositorio. Las copias en otros lugares (instrucciones del proyecto, documentos de trabajo) se toman de acá.
 
 ## Vocabulario mínimo
 
