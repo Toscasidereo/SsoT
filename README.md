@@ -63,4 +63,4 @@ Cada regla de las instrucciones cita el error que la motivó, con su fecha.
 
 ## Conversar sobre el caso
 
-Comentarios, críticas y preguntas son bienvenidos. Abrí un *issue* en este repositorio. Una buena primera pregunta: **¿qué pieza de este sistema usarías en tu proyecto y cuál te sobra?**
+La conversación es una sola y está en la [discusión #9 de nexus-hybrid](https://github.com/Toscasidereo/nexus-hybrid/discussions/9), en inglés y en español. Comentarios, críticas y preguntas son bienvenidos ahí. Una buena primera pregunta: **¿qué pieza de este sistema usarías en tu proyecto y cuál te sobra?**
