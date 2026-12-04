@@ -1,10 +1,10 @@
 # SsoT · Cómo un humano y un agente LLM aprendieron a trabajar juntos
 
-**Un caso real, documentado mientras ocurría.** Durante semanas, una persona (el **CRO**) y un agente LLM (el **Sistema**) trabajaron en un proyecto de investigación cuantitativa en divisas. La búsqueda de una estrategia rentable dio resultados negativos. Lo que sí salió de ese trabajo es lo que se publica acá: **el sistema de trabajo que construyeron**, con las reglas, cómo se comunicaron, qué contó como evidencia y quién decidía qué. Ese sistema cambió cada vez que algo falló.
+**Un caso real, documentado mientras ocurría.** Durante dos años, una persona que no escribe código (el **CRO**) trabajó con agentes LLM (el **Sistema**) en un proyecto de investigación cuantitativa en divisas: todo el código y las instrucciones se escribieron en coautoría con los modelos. Las versiones que se publican acá cubren el tramo final, de noviembre a diciembre de 2026, cuando el sistema de trabajo se formalizó. La búsqueda de una estrategia rentable dio resultados negativos. Lo que sí salió de ese trabajo es lo que se publica acá: **el sistema de trabajo que construyeron**, con las reglas, cómo se comunicaron, qué contó como evidencia y quién decidía qué. Ese sistema cambió cada vez que algo falló.
 
 Cada regla de las instrucciones cita el error que la motivó, con su fecha.
 
-> **In English, briefly.** A real, contemporaneous record of a human (the "CRO") and an LLM agent working together for weeks on quantitative FX research. The trading results were negative; what this repository shares is the *working system* they built: the instructions, the evidence rules, the authority model, and how each rule was added after a specific failure. The texts are in Spanish. The current version (V5) is project-agnostic and meant to be reused.
+> **In English, briefly.** A real, contemporaneous record of a human who does not write code (the "CRO") working with LLM agents on quantitative FX research. The trading results were negative; what this repository shares is the *working system* they built: the instructions, the evidence rules, the authority model, and how each rule was added after a specific failure. The texts are in Spanish. The current version (V5) is project-agnostic and meant to be reused.
 
 ## Para quién es
 
@@ -46,7 +46,8 @@ Cada regla de las instrucciones cita el error que la motivó, con su fecha.
 
 ## Lo que conviene saber antes de leer
 
-- **Los repositorios de trabajo son privados.** Uno de ellos ejecuta código en una máquina de cómputo, así que abrirlo sería un riesgo de seguridad. Los commits que citan las versiones y los relatos están en esos repositorios. Acá se publican los textos y la historia, no los datos ni los resultados de las corridas.
+- **Testigos.** El laboratorio original, [nexus-hybrid](https://github.com/Toscasidereo/nexus-hybrid), es público. Los repositorios de la etapa de búsqueda son privados: uno de ellos ejecuta código en una máquina de cómputo, y abrirlo sería un riesgo de seguridad. Acá se publican los textos y la historia, no los datos ni los resultados de las corridas.
+- **Antecedentes.** El relato en primera persona del CRO está en el [issue #8](https://github.com/Toscasidereo/nexus-hybrid/issues/8) de nexus-hybrid, y la primera invitación a debatir, en inglés y español, en su [discusión #9](https://github.com/Toscasidereo/nexus-hybrid/discussions/9).
 - **El agente es Claude**, de Anthropic, usado en distintas sesiones. Buena parte de los textos los redactó el agente y los revisó y ratificó el humano. Esa división del trabajo es parte de lo que se documenta.
 - **No es una recomendación de inversión** ni una estrategia de trading.
 - **Es un caso, no un estándar.** Las reglas funcionaron para este proyecto y para esta pareja de trabajo. Su valor está en lo que muestran, no en que haya que copiarlas tal cual.
